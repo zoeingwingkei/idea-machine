@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.the-idea-machine.com/sitemap.xml
+Sitemap: https://the-idea-machine.kay-zhang.com/sitemap.xml

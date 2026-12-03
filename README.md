@@ -9,7 +9,7 @@ idea. It has two modes:
 
 Each mode has over 1,000,000 combinations, in English and Chinese.
 
-**Use it at [the-idea-machine.com](https://www.the-idea-machine.com/).** You
+**Use it at [the-idea-machine.kay-zhang.com](https://the-idea-machine.kay-zhang.com/).** You
 don't need to run this code to use the app — the live site is the intended
 way to play with it.
 
@@ -31,14 +31,14 @@ way to play with it.
 
 Around the machine:
 
-- [**About**](https://www.the-idea-machine.com/about/) — how it works, the two
+- [**About**](https://the-idea-machine.kay-zhang.com/about/) — how it works, the two
   modes, and FAQ.
-- [**Examples**](https://www.the-idea-machine.com/examples/) — real rolls
+- [**Examples**](https://the-idea-machine.kay-zhang.com/examples/) — real rolls
   from both modes, each with a one-line pitch.
-- [**Maps**](https://www.the-idea-machine.com/maps/) — every item on each
+- [**Maps**](https://the-idea-machine.kay-zhang.com/maps/) — every item on each
   mode's three reels, by category
-  ([Hackathon](https://www.the-idea-machine.com/maps/hackathon/)).
-- [**Legacy**](https://www.the-idea-machine.com/legacy/) — the original
+  ([Hackathon](https://the-idea-machine.kay-zhang.com/maps/hackathon/)).
+- [**Legacy**](https://the-idea-machine.kay-zhang.com/legacy/) — the original
   slot-machine design (v1).
 
 ## Contributing
