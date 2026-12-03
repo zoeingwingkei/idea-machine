@@ -1,6 +1,6 @@
 {
   "_comment": "Single source for the words around the machine: the model plate (the page's <h1>) and description on each landing page, the About page, and the Map pages. Read by the React pages AND by scripts/generate-route-shells.mjs, which writes the same text into each page's static HTML so crawlers that don't run JavaScript (ChatGPT, Claude, Perplexity) see it too. Edit wording only here. {n0} {n1} {n2} = item counts of a mode's three reels. Example rolls must use exact English item names from src/data/maps — the build fails if one isn't found.",
-  "siteUrl": "https://www.the-idea-machine.com",
+  "siteUrl": "https://the-idea-machine.kay-zhang.com",
   "updated": "2026-11-19",
   "maker": {
     "name": "Kay Zhang",

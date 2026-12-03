@@ -18,8 +18,8 @@ import { esc } from "./util";
 // hackathon one also carries utm_content=hackathon so its scans can be told
 // apart. The product QR is the same file the legacy share card uses.
 const QR: Record<ModeId, { src: string; site: string }> = {
-  product: { src: productQr, site: "the-idea-machine.com" },
-  hackathon: { src: hackathonQr, site: "the-idea-machine.com/hackathon" },
+  product: { src: productQr, site: "the-idea-machine.kay-zhang.com" },
+  hackathon: { src: hackathonQr, site: "the-idea-machine.kay-zhang.com/hackathon" },
 };
 
 /** Everything the card shows, already in the current language. */
